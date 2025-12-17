@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-ai {
+    background-image: url("/src/assets/bg.jpg");
+  }
+}
